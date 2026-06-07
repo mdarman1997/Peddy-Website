@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PET ADAPTION</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <header>
+
+    <nav class="w-11/12 mx-auto py-3 flex justify-between items-center border-b">
+      <div class="navbar bg-base-100">
+        <div class="navbar-start">
+          <div class="logo w-[100px]">
+            <img src="images/logo.webp" alt="" />
+          </div>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li><a>Home</a></li>
+            <li><a>Shop</a> </li>
+            <li><a>Contract</a></li>
+          </ul>
+        </div>
+        <div class="navbar-end">
+          <div class="w-[50px]">
+            <img class="" src="https://img.icons8.com/?size=100&id=7820&format=png&color=000000" alt="">
+          </div>
+
+        </div>
+      </div>
+    </nav>
+
+  </header>
+
+  <main>
+      <div class="hero min-h-full ">
+        <div class="hero-content text-center">
+          <div class=" gap-10 max-w-lg ">
+            <p>Bringing Families Together</p>
+            <h1 class="text-5xl font-bold">Your Path to Adoption Starts Here </h1>
+            <p class="py-6">
+              It is a long established fact that a reader will be distracted by the readable content of a page when
+              looking at its layout. The point of using Lorem Ipsum is that it has a.
+            </p>
+            <button class="btn bg-teal-800 text-white">View More</button>
+            <img src="images/pet.webp" alt="">
+          </div>
+        </div>
+      </div>
+  
+  </main>
+  <section>
+<div>
+  <div class="hero min-h-full ">
+    <div class="hero-content text-center">
+      <div class=" gap-10 max-w-lg ">
+      
+        <h1 class="text-5xl font-bold">Adopt  Your  Best Friend </h1>
+        <p class="py-6">
+          It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a.
+        </p>
+        <button class="btn bg-teal-800 text-white">View More</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+  </section>
+<div class="mx-8 p-7">
+  <nav id="categories" class="py-3 flex gap-5 justify-between">
+
+  </nav>
+</div>
+
+<div class=" m-8 px-5 flex justify-between">
+
+  <div>
+    <p class="text-2xl font-bold">Best Deal For you</p>
+  </div>
+  <div><button class="btn btn-accent  bg-teal-800 text-white font-bold ">Sort By price</button></div>
+</div>
+
+<section id="pet-items" class="w-11/12 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+</section>
+
+<button id="showModalData" class="btn hidden" onclick="customModal.showModal()">open modal</button>
+<dialog id="customModal" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+    <div id="modal-content">
+
+    </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+
+  
+
+
+
+
+  <script src="js/index.js"></script>
+</body>
+
+</html>
